@@ -1,25 +1,28 @@
-# Shieldara Security | Public Audit Ledger
+Shieldara Security | Public Audit Ledger
 
-This repository serves as the public documentation index for smart contract and Web3 protocol security audits executed by Shieldara Security.
+Official public repository for smart contract security reviews, exploit proof-of-concepts, and mitigation verifications conducted by Shieldara Security.
 
-## Operational Methodology
+Published Audit Reports (2026)
 
-Shieldara Security implements a strict, deterministic evaluation protocol for decentralized architectures. Our verification matrix includes:
-* **Manual Logic Verification:** Senior-led, invariant-focused architectural review.
-* **Static Analysis:** Automated vulnerability identification utilizing established AST parsing frameworks.
-* **Fuzzing & Invariant Testing:** State-space exploration to validate core protocol mechanics under extreme parameters.
 
-## Repository Architecture
+Date	Protocol	Ecosystem	Scope & Status
+Dec 2026
+	Spin (@spindottrading)	HyperEVM / EVM	Core Contracts & Guard Upgrade (Fix Review Verified)
+Dec 2026
+	Miki Onchain Agent Patterns	Base / EVM	Multi-Agent Execution & Arbitration (Fix Review Verified)
 
-* `/reports` - Finalized, client-approved security evaluations.
- 
-## Scope Initialization
 
-To initiate a codebase evaluation or request architectural consulting, utilize the following network parameters:
+Audit Methodology
 
-* **Infrastructure:** [shieldara.xyz](https://shieldara.xyz)
-* **Secure Comm:** [t.me/shieldara](https://t.me/shieldara)
-* **X / Network:** [@shieldarasec](https://x.com/shieldarasec)
+Every Shieldara Security engagement combines deep manual review with deterministic exploit verification:
+• Manual Architecture & Logic Review: Line-by-line inspection of access controls, economic invariants, state transitions, and cross-contract trust boundaries.
+• Executable Proof-of-Concepts (PoCs): Custom Foundry and Move test suites demonstrating exact exploit paths and mainnet fork impact with zero false positives.
+• Automated Static Analysis & Fuzzing: AST scanning, differential fuzzing, and mutation testing to uncover edge-case regressions.
+• Post-Fix Verification: Dedicated mitigation review confirming that every patched vulnerability is resolved without introducing new attack surfaces.
 
----
-*System.Status: SECURE*
+Request an Audit
+
+Need a fast, PoC-backed security review before mainnet deployment or a major protocol upgrade?
+• Website: shieldara.xyz
+• Telegram: t.me/shieldara
+• X (Twitter): @shieldarasec
