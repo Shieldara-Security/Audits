@@ -7,7 +7,7 @@ Official public repository of smart contract security reviews, with proof-of-con
 | Date | Protocol | Scope & Status |
 |------|----------|----------------|
 | Dec 2026 | Spin ([@spindottrading](https://x.com/spindottrading)) | Robinhood Chain / Arbitrum: core contracts, bot guard, positions, creator vaults, perps. Fix review verified |
-| Dec 2026 | Miki Onchain Agent Patterns | Base / EVM: multi-agent execution and arbitration. Fix review verified |
+| Dec 2026 | Miki Onchain Agent Patterns ([@noura_besh](https://x.com/noura_besh)) | Base / EVM: multi-agent execution and arbitration. Fix review verified |
 
 ## Audit Methodology
 
