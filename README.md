@@ -8,16 +8,16 @@ This is our public audit ledger. Every report here includes the findings, the pr
 
 ## Published Reports
 
-| Date | Client | Network | Scope | Fix review |
-|------|--------|---------|-------|------------|
-| Dec 2026 | **Cloak** ([@cloakonelysium](https://x.com/cloakonelysium)) | Elysium (Arbitrum Orbit) | Sealed-bid launches, NFT drops, OTC sales, private vaults and swaps, buyback, governor | ✅ Verified |
-| Dec 2026 | **Spin** ([@spindottrading](https://x.com/spindottrading)) | Robinhood Chain / Arbitrum | Core contracts, bot guard, positions, creator vaults, perps | ✅ Verified |
-| Dec 2026 | **Miki Onchain Agent Patterns** ([@noura_besh](https://x.com/noura_besh)) | Base / EVM | Multi-agent execution and arbitration | ✅ Verified |
+| Date | Client | Network | Scope | Fix review | Report |
+|------|--------|---------|-------|------------|--------|
+| Dec 2026 | **Cloak** ([@cloakonelysium](https://x.com/cloakonelysium)) | Elysium (Arbitrum Orbit) | Sealed-bid launches, NFT drops, OTC sales, private vaults and swaps, buyback, governor | ✅ Completed | [📄 PDF](https://github.com/Shieldara-Security/Audits/blob/main/Cloak%20Security%20Review.pdf) |
+| Dec 2026 | **Spin** ([@spindottrading](https://x.com/spindottrading)) | Robinhood Chain / Arbitrum | Core contracts, bot guard, positions, creator vaults, perps | ✅ Completed | [📄 PDF](https://github.com/Shieldara-Security/Audits/blob/main/Spin%20Security%20Review.pdf) |
+| Dec 2026 | **Miki Onchain Agent Patterns** ([@noura_besh](https://x.com/noura_besh)) | Base / EVM | Multi-agent execution and arbitration | ✅ Completed | [📄 PDF](https://github.com/Shieldara-Security/Audits/blob/main/miki-onchain-agent-patterns%20Security%20Review.pdf) |
 
 ## How We Work
 
 1. **Manual review.** We read the code line by line: access control, economic logic, state changes and trust between contracts.
-2. **Proof for every finding.** Each issue is reproduced with a Foundry test, on a fork of the live chain wherever possible. If we can't prove it, we don't report it.
+2. **Proof for every finding.** Each issue is reproduced with a test or script, on a fork of the live chain wherever possible. If we can't prove it, we don't report it.
 3. **Fuzzing and static analysis.** We test edge cases that are easy to miss by hand.
 4. **Fix review.** We check that each fix works and look for new issues it may bring.
 
